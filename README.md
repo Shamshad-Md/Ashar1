@@ -15,6 +15,7 @@ A front-end-only flashcards web application to help users learn Spanish vocabula
 - TypeScript
 - Vite
 - React Router DOM
+- Playwright (E2E Testing)
 
 ## Getting Started
 
@@ -51,6 +52,19 @@ The built files will be in the `dist` directory.
 npm run preview
 ```
 
+### Run E2E Tests
+
+```bash
+# Run all tests
+npm run test:e2e
+
+# Run tests in UI mode (interactive)
+npm run test:e2e:ui
+
+# Run tests in headed mode (see browser)
+npm run test:e2e:headed
+```
+
 ## Project Structure
 
 ```
@@ -62,9 +76,16 @@ FlashCards/
 │   ├── App.tsx        # Main app component with routing
 │   ├── main.tsx       # Entry point
 │   └── index.css      # Global styles
+├── e2e/               # End-to-end tests
+│   ├── home-page.spec.ts
+│   ├── category-selection.spec.ts
+│   ├── study-mode.spec.ts
+│   ├── stats-page.spec.ts
+│   └── README.md
 ├── docs/              # Documentation
 │   ├── specification.md
 │   └── TODO.md
+├── playwright.config.ts
 └── package.json
 ```
 
